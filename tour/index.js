@@ -1,0 +1,1 @@
+"use strict";import start from"./01-start.js";import setup from"./02-setup.js";import crew from"./03-crew.js";import plan from"./04-plan.js";import mockup from"./05-mockup.js";import build from"./06-build.js";import review from"./07-review.js";import release from"./08-release.js";export const chapters=[start,setup,crew,plan,mockup,build,review,release];
