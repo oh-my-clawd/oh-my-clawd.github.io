@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oh My Clawd: a crew of pixel Clawds for the Claude desktop app</title>
-<meta name="description" content="A fan-made mod for the Claude desktop app: a pixel Clawd for each chat, a car on Tickets for each piece of work, and every decision waits for your yes.">
+<meta name="description" content="A fan-made mod for Claude Code in the desktop app: a pixel Clawd for each chat, a car on Tickets for each piece of work, and every decision waits for your yes.">
 <meta name="theme-color" content="#05090B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oh My Clawd">
 <meta property="og:title" content="Oh My Clawd: a crew of pixel Clawds for the Claude desktop app">
-<meta property="og:description" content="Scroll through how a crew of Clawds built this site with Oh My Clawd, one ticket at a time, with one person saying yes.">
+<meta property="og:description" content="A fan-made mod for Claude Code in the desktop app. See which chats need you, and answer in one place.">
 <meta property="og:image" content="https://oh-my-clawd.github.io/design/assets/share.png">
 <meta property="og:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, a car, and a line of small ticket cars heading for Release.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Oh My Clawd: a crew of pixel Clawds for the Claude desktop app">
-<meta name="twitter:description" content="Scroll through how a crew of Clawds built this site with Oh My Clawd, one ticket at a time, with one person saying yes.">
+<meta name="twitter:description" content="A fan-made mod for Claude Code in the desktop app. See which chats need you, and answer in one place.">
 <meta name="twitter:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, a car, and a line of small ticket cars heading for Release.">
 <link rel="canonical" href="https://oh-my-clawd.github.io/">
 <meta property="og:url" content="https://oh-my-clawd.github.io/">
@@ -29,6 +29,8 @@
 <link rel="stylesheet" href="site/site.css">
 <script type="module" src="site/page.js"></script>
 <script type="module" src="site/hello.js"></script>
+<link rel="stylesheet" href="site/demo.css">
+<script type="module" src="site/demo.js"></script>
 </head>
 <body class="g-page">
 <a class="g-skip site-skip-top" href="#footer">Skip the tour</a>
@@ -52,15 +54,38 @@
 
 <header class="g-wrap site-wide site-hero">
   <h1 class="site-banner"><img src="design/assets/oh-my-clawd-logo.svg" alt="Oh My Clawd"></h1>
-  <div class="site-hero__below">
-    <div>
-      <p class="g-lead">Oh My Clawd fills the Claude desktop app with a crew of pixel Clawds. Each chat gets one, each piece of work drives through Tickets as a car, and anything that needs your yes waits in the band above the message box.</p>
+  <div class="hero-first">
+    <div class="hero-first__words">
+      <p class="hero-line">See which chats need you, and answer in one place.</p>
+      <p class="g-lead">Oh My Clawd gives every Claude Code chat in the desktop app its own pixel Clawd. When one needs your yes, it asks right above your message box, and the rest keep working.</p>
       <div class="g-hero__cta">
         <a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd"><svg aria-hidden="true"><use href="#i-download"/></svg>Download on GitHub</a>
+        <a class="hero-watch" href="#tour" data-watch><svg aria-hidden="true"><use href="#i-play"/></svg>Watch the full tour <span>4 min</span></a>
         <span class="site-soon">Wiki · coming soon</span>
       </div>
+      <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
     </div>
-    <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod. It is not made, endorsed or supported by the makers of Claude.</span></p>
+    <section class="hero-demo" aria-label="A short demo: one chat asks, you answer, the work moves on" data-demo>
+      <div class="g-window" aria-hidden="true">
+        <div class="hero-demo__chat">
+          <div class="g-band">
+            <div class="g-band__art" data-demo-band></div>
+            <div class="g-band__main">
+              <div class="g-band__top"><span class="g-band__count"></span><span class="g-chip g-band__tool">Small</span></div>
+              <div class="g-band__ask" data-aside hidden><span class="g-band__q"></span><span class="g-band__picks"></span></div>
+              <span class="g-band__asking" data-from hidden></span>
+            </div>
+          </div>
+          <div class="g-prompt"><svg class="g-prompt__icon"><use href="#i-plus"/></svg><svg class="g-prompt__icon g-prompt__mic"><use href="#i-mic"/></svg><span class="g-prompt__send"><svg><use href="#i-send"/></svg></span></div>
+        </div>
+        <div class="hero-demo__board" data-demo-board></div>
+        <svg class="hero-demo__pointer" viewBox="0 0 16 20" data-demo-pointer><path d="M1 1v15l4-3.6 2.6 6 2.6-1.1-2.6-5.9H13z" fill="#fff" stroke="#081013" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="hero-demo__foot">
+        <button class="hero-demo__play" type="button" aria-label="Pause the demo" data-demo-play hidden><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
+        <p data-demo-says></p>
+      </div>
+    </section>
   </div>
   <div class="site-hello">
     <img src="design/assets/half-pixel/figure-still.svg" width="150" height="100" alt="" data-hello>
