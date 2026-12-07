@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oh My Clawd: a crew of pixel Clawds for the Claude desktop app</title>
-<meta name="description" content="A fan-made mod for Claude Code in the desktop app: a pixel Clawd for each chat, a car on Tickets for each piece of work, and every decision waits for your yes.">
+<meta name="description" content="A fan-made mod for Claude Code in the desktop app: a pixel Clawd for each chat, a ticket for each piece of work, and every question for you in one place.">
 <meta name="theme-color" content="#05090B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oh My Clawd">
 <meta property="og:title" content="Oh My Clawd: a crew of pixel Clawds for the Claude desktop app">
-<meta property="og:description" content="A fan-made mod for Claude Code in the desktop app. See which chats need you, and answer in one place.">
+<meta property="og:description" content="A fan-made mod for Claude Code in the desktop app. You steer, a crew of Clawds builds, and you see all the work from idea to live.">
 <meta property="og:image" content="https://oh-my-clawd.github.io/design/assets/share.png">
-<meta property="og:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, a car, and a line of small ticket cars heading for Release.">
+<meta property="og:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, one riding off to the right, and three branches off main heading for Release.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Oh My Clawd: a crew of pixel Clawds for the Claude desktop app">
-<meta name="twitter:description" content="A fan-made mod for Claude Code in the desktop app. See which chats need you, and answer in one place.">
-<meta name="twitter:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, a car, and a line of small ticket cars heading for Release.">
+<meta name="twitter:description" content="A fan-made mod for Claude Code in the desktop app. You steer, a crew of Clawds builds, and you see all the work from idea to live.">
+<meta name="twitter:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, one riding off to the right, and three branches off main heading for Release.">
 <link rel="canonical" href="https://oh-my-clawd.github.io/">
 <meta property="og:url" content="https://oh-my-clawd.github.io/">
 <meta name="twitter:image" content="https://oh-my-clawd.github.io/design/assets/share.png">
@@ -24,16 +24,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="design/tokens.css">
-<link rel="stylesheet" href="design/components.css">
-<link rel="stylesheet" href="site/site.css">
-<script type="module" src="site/page.js"></script>
-<script type="module" src="site/hello.js"></script>
-<link rel="stylesheet" href="site/demo.css">
-<script type="module" src="site/demo.js"></script>
+<link rel="stylesheet" href="design/tokens.css?v=0.3.0">
+<link rel="stylesheet" href="design/components.css?v=0.3.0">
+<link rel="stylesheet" href="site/site.css?v=0.3.0">
+<script type="module" src="site/hello.js?v=0.3.0"></script>
+<link rel="stylesheet" href="site/demo.css?v=0.3.0">
+<script type="module" src="site/demo.js?v=0.3.0"></script>
+<link rel="stylesheet" href="site/home.css?v=0.3.0">
+<script type="module" src="site/home.js?v=0.3.0"></script>
 </head>
 <body class="g-page">
-<a class="g-skip site-skip-top" href="#footer">Skip the tour</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="car" viewBox="-2 -42 132 44">
@@ -49,124 +49,173 @@
   <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
   <symbol id="i-mic" viewBox="0 0 16 16"><rect x="5.5" y="1.5" width="5" height="8" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 7.5a5 5 0 0 0 10 0M8 12.5V15" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
   <symbol id="i-expand" viewBox="0 0 16 16"><path d="M9.5 2H14v4.5M14 2 9 7M6.5 14H2V9.5M2 14l5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 16 16"><path d="M3 8a5 5 0 1 0 1.6-3.7M3 2v3h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
   <symbol id="i-send" viewBox="0 0 16 16"><path d="M8 14V2M3 7l5-5 5 5" fill="none" style="stroke:var(--c-night)" stroke-width="2.4"/></symbol>
 </svg>
 
 <header class="g-wrap site-wide site-hero">
-  <h1 class="site-banner"><img src="design/assets/oh-my-clawd-logo.svg" alt="Oh My Clawd"></h1>
+  <h1 class="site-banner"><img src="design/assets/oh-my-clawd-logo.svg" alt="Oh My Clawd"><span class="site-banner__tag">Alpha</span></h1>
+  <p class="hero-fan"><svg aria-hidden="true"><use href="#i-flag"/></svg>A fan-made mod for Claude Code. Not an official Anthropic product.</p>
   <div class="hero-first">
     <div class="hero-first__words">
-      <p class="hero-line">See which chats need you, and answer in one place.</p>
-      <p class="g-lead">Oh My Clawd gives every Claude Code chat in the desktop app its own pixel Clawd. When one needs your yes, it asks right above your message box, and the rest keep working.</p>
+      <p class="hero-line">You steer. A crew of Clawds builds.</p>
+      <p class="g-lead">You steer one lead chat in Claude Code while a crew of Clawds builds, reviews and merges. When a chat needs your yes, it asks right above your message box.</p>
       <div class="g-hero__cta">
-        <a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd"><svg aria-hidden="true"><use href="#i-download"/></svg>Download on GitHub</a>
-        <a class="hero-watch" href="#tour" data-watch><svg aria-hidden="true"><use href="#i-play"/></svg>Watch the full tour <span>4 min</span></a>
-        <span class="site-soon">Wiki · coming soon</span>
+        <a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
+        <span class="site-soon">Claude Code desktop app</span>
+        <a class="hero-data" href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">What it reads and stores</a>
       </div>
-      <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
+      <div class="hello-chat" data-hello-chat>
+        <img src="design/assets/half-pixel/figure-still.svg" width="150" height="100" alt="" data-hello>
+        <div class="hello-chat__talk">
+          <p class="hello-chat__say" aria-live="polite" data-hello-say>Hi, I’m Half-Pixel. Want to see how a crew of Clawds built this site?</p>
+          <button class="hello-chat__cmd" type="button" data-hello-ask="/clawd"><kbd>/clawd</kbd><span>plays the whole build · 4&nbsp;min</span></button>
+        </div>
+      </div>
     </div>
-    <section class="hero-demo" aria-label="A short demo: one chat asks, you answer, the work moves on" data-demo>
-      <div class="g-window" aria-hidden="true">
+    <section class="hero-demo" aria-labelledby="demo-title" data-demo>
+      <h2 class="hero-demo__title" id="demo-title">Try it: Hazel needs your yes</h2>
+      <div class="hero-demo__foot">
+        <p aria-live="polite" tabindex="-1" data-demo-says></p>
+        <span class="hero-demo__done" data-demo-done hidden>
+          <button class="hero-demo__replay" type="button" data-demo-replay><svg aria-hidden="true"><use href="#i-replay"/></svg>Replay</button>
+          <a class="hero-demo__get" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
+        </span>
+        <a class="hero-demo__tour" href="tour.html?play"><svg aria-hidden="true"><use href="#i-play"/></svg>Watch the whole build<span>4&nbsp;min</span></a>
+      </div>
+      <div class="g-window">
         <div class="hero-demo__chat">
+          <div class="hero-demo__lines">
+            <p class="g-reply" data-demo-line>Hazel’s mock-up is ready.</p>
+            <div class="g-mock" role="img" aria-label="Hazel's mock-up of the tour page: the band at the top, the tickets below it one row a lane, the crew on the left, and beside it the colours, the type and the chapter list">
+  <div class="g-mock__head"><b>Tour page · mock-up</b><span>Look · T2</span></div>
+  <div class="g-mock__stage" aria-hidden="true">
+    <div class="g-mock__pic">
+      <svg viewBox="0 0 240 150"><g class="g-mock__bp">
+        <rect x="5" y="5" width="230" height="140" rx="5" pathLength="1"/><line x1="46" y1="5" x2="46" y2="145" pathLength="1"/>
+        <rect x="78" y="18" width="124" height="28" rx="4" pathLength="1"/><rect x="78" y="52" width="124" height="7" rx="3" pathLength="1"/>
+        <line x1="46" y1="72" x2="235" y2="72" pathLength="1"/><line x1="54" y1="90" x2="228" y2="90" pathLength="1"/><line x1="54" y1="106" x2="228" y2="106" pathLength="1"/><line x1="54" y1="122" x2="228" y2="122" pathLength="1"/><line x1="54" y1="138" x2="228" y2="138" pathLength="1"/>
+      </g><text x="80" y="14">band</text><text x="54" y="83">tickets · one row a lane</text><text x="10" y="17">crew</text></svg>
+      <img src="design/assets/t141-tour-still.webp" alt="" width="720" height="450">
+    </div>
+    <div class="g-mock__side">
+      <div class="g-mock__chips"><i></i><i></i><i></i><i></i><i></i><b>Aa</b></div>
+      <div class="g-mock__rail"><i></i><i></i><i></i><i></i><i class="now"></i><i></i><i></i><i></i></div>
+      <span class="g-mock__here">you are here · 05</span>
+    </div>
+  </div>
+</div>
+          </div>
           <div class="g-band">
-            <div class="g-band__art" data-demo-band></div>
+            <div class="g-band__art" data-demo-band aria-hidden="true"></div>
             <div class="g-band__main">
-              <div class="g-band__top"><span class="g-band__count"></span><span class="g-chip g-band__tool">Small</span></div>
-              <div class="g-band__ask" data-aside hidden><span class="g-band__q"></span><span class="g-band__picks"></span></div>
+              <div class="g-band__top"><span class="g-band__count"></span><span class="g-chip g-band__tool" aria-hidden="true">Small</span></div>
+              <div class="g-band__ask" data-aside hidden><span class="g-band__q"></span><span class="g-band__picks" role="group" aria-label="Your answer"></span></div>
               <span class="g-band__asking" data-from hidden></span>
             </div>
           </div>
-          <div class="g-prompt"><svg class="g-prompt__icon"><use href="#i-plus"/></svg><svg class="g-prompt__icon g-prompt__mic"><use href="#i-mic"/></svg><span class="g-prompt__send"><svg><use href="#i-send"/></svg></span></div>
+          <div class="g-prompt" aria-hidden="true"><svg class="g-prompt__icon"><use href="#i-plus"/></svg><svg class="g-prompt__icon g-prompt__mic"><use href="#i-mic"/></svg><span class="g-prompt__send"><svg><use href="#i-send"/></svg></span></div>
         </div>
-        <div class="hero-demo__board" data-demo-board></div>
-        <svg class="hero-demo__pointer" viewBox="0 0 16 20" data-demo-pointer><path d="M1 1v15l4-3.6 2.6 6 2.6-1.1-2.6-5.9H13z" fill="#fff" stroke="#081013" stroke-width="1.4" stroke-linejoin="round"/></svg>
-      </div>
-      <div class="hero-demo__foot">
-        <button class="hero-demo__play" type="button" aria-label="Pause the demo" data-demo-play hidden><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
-        <p data-demo-says></p>
+        <div class="hero-demo__board" data-demo-board aria-hidden="true"></div>
       </div>
     </section>
   </div>
-  <div class="site-hello">
-    <img src="design/assets/half-pixel/figure-still.svg" width="150" height="100" alt="" data-hello>
-    <p>Hey, I'm Half-Pixel. I helped build this mod. <span>Scroll down to watch this site go from idea to live.</span></p>
-  </div>
+
 </header>
 
 <main>
-  <section class="site-tour" id="tour" aria-label="A scrolling replay of how this site was made">
-    <div class="site-tour__stick">
-      <div class="g-wrap site-wide g-stage-wrap">
-        <div class="g-stage">
-          <div class="g-window g-window--side" role="region" aria-label="A drawn chat window where the mod's band and pane replay the tour" data-window>
-            <div class="g-window__bar"><span class="g-window__title" data-title></span></div>
-            <div class="g-window__body">
-              <div class="g-side" aria-hidden="true" data-sessions></div>
-              <div class="g-chat">
-                <div class="site-lines" data-lines></div>
-                <div class="g-chat__grow"></div>
-                <div class="g-dock">
-                  <div class="g-band" data-band>
-                    <div class="g-band__art" data-host="band" aria-hidden="true"></div>
-                    <div class="g-band__main">
-                      <div class="g-band__top"><span class="g-band__count" data-band-count></span><span class="g-chip g-band__tool" aria-hidden="true">Small</span></div>
-                      <div class="g-band__ask" data-band-ask hidden><span class="g-band__q" data-band-q></span><span class="g-band__picks" data-band-picks></span></div>
-                      <span class="g-band__live" data-band-live hidden></span>
-                      <span class="g-band__asking" data-band-asking aria-hidden="true" hidden>This chat is asking you</span>
-                    </div>
-                    <div class="g-band__foot">
-                      <span class="g-band__agents" data-band-agents hidden></span>
-                      <span class="g-band__gauge" aria-hidden="true">Context: 13%<i></i><span class="g-chip g-chip--line">Compact</span></span>
-                    </div>
-                  </div>
-                </div>
-                <div class="g-prompt"><svg class="g-prompt__icon" aria-hidden="true"><use href="#i-plus"/></svg><span data-typed></span><svg class="g-prompt__icon g-prompt__mic" aria-hidden="true"><use href="#i-mic"/></svg><span class="g-prompt__send"><svg aria-hidden="true"><use href="#i-send"/></svg></span></div>
-              </div>
-              <div class="g-pane g-pane--side site-pane--side" data-pane="side">
-                <div class="g-tabs"><span>Yard</span><span>Tickets</span><span>Crew</span><b class="g-tabs__expand" aria-hidden="true"><svg><use href="#i-expand"/></svg></b></div>
-                <div class="g-pane-frame" data-host="side" aria-hidden="true"></div>
-                <div class="g-pane__foot" hidden><div class="g-qcard" data-qcard></div></div>
-              </div>
-              <div class="g-pane g-pane--bottom site-pane--bottom" data-pane="bottom" hidden>
-                <div class="g-tabs"><span>Yard</span><span>Tickets</span><span>Crew</span><b class="g-tabs__expand" aria-hidden="true"><svg><use href="#i-expand"/></svg></b></div>
-                <div class="g-pane-frame" data-host="bottom" aria-hidden="true"></div>
-                <div class="g-pane__foot" hidden><div class="g-qcard" data-qcard></div></div>
-              </div>
-            </div>
-          </div>
-          <nav class="g-rail" aria-label="Jump to a chapter of the tour" data-rail>
-            <span class="g-rail__count" aria-hidden="true"><span data-rail-count>01</span><small>/08</small></span>
-            <ol>
-              <li data-chapter="01"><svg class="g-rail__car" viewBox="0 0 132 44" aria-hidden="true"><use href="#car"/></svg><a><span class="g-rail__num">01</span> <span class="g-rail__name">Start</span></a></li>
-              <li data-chapter="02"><a><span class="g-rail__num">02</span> <span class="g-rail__name">Setup</span></a></li>
-              <li data-chapter="03"><a><span class="g-rail__num">03</span> <span class="g-rail__name">Crew</span></a></li>
-              <li data-chapter="04"><a><span class="g-rail__num">04</span> <span class="g-rail__name">Plan</span></a></li>
-              <li data-chapter="05"><a><span class="g-rail__num">05</span> <span class="g-rail__name">Mock-up</span></a></li>
-              <li data-chapter="06"><a><span class="g-rail__num">06</span> <span class="g-rail__name">Build</span></a></li>
-              <li data-chapter="07"><a><span class="g-rail__num">07</span> <span class="g-rail__name">Review and merge</span></a></li>
-              <li data-chapter="08"><a><span class="g-rail__num">08</span> <span class="g-rail__name">Release</span></a></li>
-            </ol>
-            <button class="g-skip site-play" type="button" aria-label="Play the tour" data-play hidden><svg aria-hidden="true"><use href="#i-play"/></svg>Play</button>
-            <a class="g-skip" href="#footer">Skip the tour</a>
-          </nav>
-          <p class="g-caption" aria-live="polite" data-caption></p>
-        </div>
+<section class="g-wrap site-wide part show" aria-labelledby="show-title">
+  <div class="show__stick" data-show-stick>
+  <h2 class="part__title" id="show-title"><span>01</span>What it shows</h2>
+  <div class="show__grid">
+    <div class="show__steps">
+    <article class="show__step is-now" data-feat data-tab="Tickets" data-crop="0 0 1049 520" aria-labelledby="f-tickets">
+      <h3 id="f-tickets"><button type="button" class="show__open" data-open><span class="show__tab">Tickets</span>Every piece of work is a ticket</button></h3>
+      <div class="show__body">
+        <p>Tickets shows your work one row a lane, and each ticket moves from Idea to Live as the work goes on.</p>
+        <span data-shot="4.1" class="is-on" data-crop="0 0 1049 520" data-says="The lead proposes the work as tickets, lane by lane, and files them when you agree." hidden></span><span data-shot="5.2" data-crop="52 0 1049 520" data-says="Work that needs a look first gets a mock-up, and waits there for your yes." hidden></span><span data-shot="5.4" data-crop="366 0 1049 520" data-says="Approved work waits here for its turn to be built." hidden></span><span data-shot="6.1" data-crop="680 0 1049 520" data-says="Answer Go and press start: the work runs in parallel, one ticket and one branch each." hidden></span><span data-shot="7.2" data-crop="957 0 1049 520" data-says="Each branch is checked before it merges." hidden></span><span data-shot="8.3" data-crop="957 0 1049 520" data-says="On the board, Live means a ticket is released." hidden></span>
+        <p class="feat__says" aria-live="polite" data-feat-says>The lead proposes the work as tickets, lane by lane, and files them when you agree.</p>
       </div>
+    </article>
+    <article class="show__step" data-feat data-tab="Yard" data-crop="-20 -186 1780 882" aria-labelledby="f-yard">
+      <h3 id="f-yard"><button type="button" class="show__open" data-open><span class="show__tab">Yard</span>Every branch, and how it is doing</button></h3>
+      <div class="show__body">
+        <p>Yard draws your branches off main, with the chat working on each one.</p>
+        <span data-shot="6.3" class="is-on" data-crop="-20 -186 1780 882" data-says="Our build ran nine branches at once. Whatever waits on you shows above your message box." hidden></span><span data-shot="7.3@12968" data-crop="1190 110 816 404" data-says="Oh My Clawd never merges or releases. Nothing goes live without your yes." hidden></span>
+        <p class="feat__says" aria-live="polite" data-feat-says>Our build ran nine branches at once. Whatever waits on you shows above your message box.</p>
+      </div>
+    </article>
+    <article class="show__step" data-feat data-tab="Crew" data-crop="-115 -113 874 433" aria-labelledby="f-crew">
+      <h3 id="f-crew"><button type="button" class="show__open" data-open><span class="show__tab">Crew</span>Every chat, and who started whom</button></h3>
+      <div class="show__body">
+        <p>Crew gives every chat on the project its own Clawd, and shows which chat started it.</p>
+        <span data-shot="3.2" data-says="In our build, the Conductor started a Designer, a Writer, a Build lead, a Reviewer and a Scribe." hidden></span>
+        <p class="feat__says" aria-live="polite" data-feat-says>In our build, the Conductor started a Designer, a Writer, a Build lead, a Reviewer and a Scribe.</p>
+      </div>
+    </article>
     </div>
-  </section>
+    <div class="show__pane feat__pane">
+      <div class="feat__tabs" aria-hidden="true" data-show-tabs><span data-tab="Yard">Yard</span><span data-tab="Tickets" class="is-on">Tickets</span><span data-tab="Crew">Crew</span></div>
+      <div class="show__view">
+        <div class="feat__shot" data-shot-host data-show-host aria-hidden="true"></div>
+        <button type="button" class="show__nudge" data-nudge="-1" aria-label="Move the view left"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button type="button" class="show__nudge" data-nudge="1" aria-label="Move the view right"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      </div>
+      <div class="show__rail" data-show-rail data-tab="Tickets"><i></i><div data-for="Tickets"><span aria-hidden="true"></span><button type="button" data-k="0" aria-label="Show Idea">Idea</button><button type="button" data-k="1" aria-label="Show Mock-up">Mock-up</button><button type="button" data-k="2" aria-label="Show Approved">Approved</button><button type="button" data-k="3" aria-label="Show Building">Building</button><button type="button" data-k="4" aria-label="Show Review">Review</button><button type="button" data-k="5" aria-label="Show Live">Live</button></div><div data-for="Yard" hidden><button type="button" data-k="0" aria-label="Show Nine at once">Nine at once</button><span aria-hidden="true"></span><button type="button" data-k="1" aria-label="Show Merged">Merged</button></div><div data-for="Crew" hidden><button type="button" data-k="0" aria-label="Show The whole crew">The whole crew</button></div></div>
+    </div>
+  </div>
+  </div>
+</section>
+<section class="g-wrap site-wide part why" aria-labelledby="why-title">
+  <h2 class="part__title" id="why-title"><span>02</span>Why it helps</h2>
+  <ul class="why__list"><li><div class="why__win" aria-hidden="true"><div class="g-band why__band"><div class="g-band__art why__art" data-why-shot="6.3" data-surface="band"></div><div class="g-band__main"><div class="g-band__top"><span class="g-band__count">Nothing waiting · <b>9 under way</b> · 1 idea</span><span class="g-chip g-band__tool">Small</span></div></div></div><div class="g-prompt"><svg class="g-prompt__icon"><use href="#i-plus"></use></svg><svg class="g-prompt__icon g-prompt__mic"><use href="#i-mic"></use></svg><span class="g-prompt__send"><svg><use href="#i-send"></use></svg></span></div></div><b>See your chats at work</b><span>The band shows the chats busy on your project, each Clawd at its own work, and counts what is under way.</span></li><li><div class="why__win" aria-hidden="true"><div class="g-band why__band"><div class="g-band__art why__art" data-why-shot="design/assets/band/band-director.svg" data-surface="band"></div><div class="g-band__main"><div class="g-band__top"><span class="g-band__count"><b>1 needs you</b> · 8 under way</span><span class="g-chip g-band__tool">Small</span></div><div class="g-band__ask" data-aside><span class="g-band__q">Approve the mock-up?</span><span class="g-band__picks"><span class="g-pick">Approve</span></span></div><span class="g-band__asking">Designer Hazel Clawd, just now</span></div></div><div class="g-prompt"><svg class="g-prompt__icon"><use href="#i-plus"></use></svg><svg class="g-prompt__icon g-prompt__mic"><use href="#i-mic"></use></svg><span class="g-prompt__send"><svg><use href="#i-send"></use></svg></span></div></div><b>Answer without switching chats</b><span>A question from any chat waits above your message box, with its answers as buttons.</span></li><li><div class="why__win why__win--board" aria-hidden="true"><span class="why__art why__art--board" data-why-shot="6.1" data-surface="bottom" data-crop="0 0 2006 490"></span></div><b>Know where every change stands</b><span>Each change is a ticket that moves from Idea to Live, so you see what is being built, what is in review and what is ready to release.</span></li><li><div class="why__win why__win--board" aria-hidden="true"><span class="why__art why__art--board" data-why-shot="6.4" data-surface="bottom" data-crop="0 30 2006 490"></span></div><b>See which branches merge cleanly</b><span>Yard draws every branch off main and flags whether it would merge cleanly, would clash, or has fallen behind, so you know before you merge.</span></li></ul>
+</section>
+<section class="g-wrap site-wide part fun" aria-labelledby="fun-title">
+  <h2 class="part__title" id="fun-title"><span>03</span>The fun part</h2>
+  <p class="part__lead">Every chat gets its own pixel Clawd. The first word of its name picks the look, and what the chat does sets off its move. Pick one.</p>
+  <div class="fun__stage" data-fun>
+    <figure class="fun__spot" aria-live="polite">
+      <div class="fun__spot-pic" data-fun-pic><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/conductor-still.svg"><img src="design/assets/moves/conductor.svg" alt="" loading="lazy"></picture></div>
+      <figcaption><b data-fun-name>Conductor</b><span class="fun__move" data-fun-move>Conducts a bar</span><span data-fun-when>The steering chat, while it types.</span><span class="fun__names">Chat names: <span data-fun-names>Conductor, Maestro</span></span></figcaption>
+    </figure>
+    <div class="fun__groups">
+      <h3 class="fun__group" id="fun-looks">Looks<span>The first word of the chat’s name</span></h3>
+      <ul class="fun__crew" aria-labelledby="fun-looks"><li><button type="button" class="fun__pick" aria-pressed="true" data-fun-id="conductor" data-name="Conductor" data-move="Conducts a bar" data-when="The steering chat, while it types." data-names="Conductor, Maestro"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/conductor-still.svg"><img src="design/assets/moves/conductor.svg" alt="" loading="lazy"></picture><span>Conductor</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="director" data-name="Director" data-move="Claps the slate" data-when="The steering chat, while it types." data-names="Director, Chief, Nexus"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/director-still.svg"><img src="design/assets/moves/director.svg" alt="" loading="lazy"></picture><span>Director</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="lead" data-name="Lead" data-move="Raises the flag" data-when="While a question it asked waits on you." data-names="Lead, App, Platform, Website"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/lead-still.svg"><img src="design/assets/moves/lead.svg" alt="" loading="lazy"></picture><span>Lead</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="developer" data-name="Developer" data-move="Raises the laptop" data-when="While a question it asked waits on you." data-names="Developer, Coder, Build, Engineer, Data"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/developer-still.svg"><img src="design/assets/moves/developer.svg" alt="" loading="lazy"></picture><span>Developer</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="designer" data-name="Designer" data-move="Dabs the brush" data-when="While a question it asked waits on you." data-names="Designer, Artist, Writer, Picture"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/designer-still.svg"><img src="design/assets/moves/designer.svg" alt="" loading="lazy"></picture><span>Designer</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="review" data-name="Reviewer" data-move="Lifts the magnifier" data-when="While a question it asked waits on you." data-names="Review, Audit, Quality, Checker, Tester"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/review-still.svg"><img src="design/assets/moves/review.svg" alt="" loading="lazy"></picture><span>Reviewer</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="explore" data-name="Explorer" data-move="Lights the lantern" data-when="While a question it asked waits on you." data-names="Explore, Research, Scout, Plan"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/explore-still.svg"><img src="design/assets/moves/explore.svg" alt="" loading="lazy"></picture><span>Explorer</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="scribe-quill" data-name="Scribe" data-move="Raises the inked quill" data-when="While a question it asked waits on you." data-names="Scribe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/scribe-quill-still.svg"><img src="design/assets/moves/scribe-quill.svg" alt="" loading="lazy"></picture><span>Scribe</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="foreman" data-name="Foreman" data-move="Turns the stamped parcel" data-when="While it is awake in the band." data-names="Foreman"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/foreman-still.svg"><img src="design/assets/moves/foreman.svg" alt="" loading="lazy"></picture><span>Foreman</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="plain" data-name="Anyone else" data-move="Thinks it over" data-when="A helper between tools, when it has no move of its own." data-names="Any other name"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/plain-still.svg"><img src="design/assets/moves/plain.svg" alt="" loading="lazy"></picture><span>Anyone else</span></button></li></ul>
+      <h3 class="fun__group" id="fun-moves">Moves<span>What any chat does</span></h3>
+      <ul class="fun__crew" aria-labelledby="fun-moves"><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="guard" data-name="Guard" data-move="Stamps the commit" data-when="Any chat that owns a ticket, when it commits. A Review helper also stamps while it thinks." data-names="Review"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/guard-still.svg"><img src="design/assets/moves/guard.svg" alt="" loading="lazy"></picture><span>Stamps the commit</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="medic" data-name="Medic" data-move="Mends a failed check" data-when="Any chat that edits after its own test failed. A Fixer helper also mends while it thinks." data-names="Fixer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/medic-still.svg"><img src="design/assets/moves/medic.svg" alt="" loading="lazy"></picture><span>Mends a failed check</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="tester" data-name="Tester" data-move="Times the tests" data-when="Any chat running a test command. Tester, Quality and Foreman chats also time while they think." data-names="Tester, Quality, Foreman"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/tester-still.svg"><img src="design/assets/moves/tester.svg" alt="" loading="lazy"></picture><span>Times the tests</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="gardener" data-name="Gardener" data-move="Prunes the branch" data-when="Any chat whose edit removes more lines than it adds, or that deletes a branch." data-names="Any name"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/gardener-still.svg"><img src="design/assets/moves/gardener.svg" alt="" loading="lazy"></picture><span>Prunes the branch</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="scribe" data-name="Scribe" data-move="Writes the log" data-when="Any chat writing notes or memory. A Scribe or Archivist also writes while it thinks." data-names="Scribe, Archivist"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/scribe-still.svg"><img src="design/assets/moves/scribe.svg" alt="" loading="lazy"></picture><span>Writes the log</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="launchmaster" data-name="Launchmaster" data-move="Launches the release" data-when="A Release helper while it thinks, and sometimes when a ticket goes live." data-names="Release"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/launchmaster-still.svg"><img src="design/assets/moves/launchmaster.svg" alt="" loading="lazy"></picture><span>Launches the release</span></button></li><li><button type="button" class="fun__pick" aria-pressed="false" data-fun-id="janitor" data-name="Janitor" data-move="Sweeps up" data-when="A Janitor helper with nothing else to do." data-names="Janitor, Ops, Tidy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="design/assets/moves/janitor-still.svg"><img src="design/assets/moves/janitor.svg" alt="" loading="lazy"></picture><span>Sweeps up</span></button></li></ul>
+    </div>
+  </div>
+  <h3 class="fun__sub">When a chat needs you</h3>
+  <p class="fun__sub-lead">When Alder asks you something, a Clawd takes off from Alder’s ticket on the board and Alder leaps up into the band. When you answer, Alder drops back down and the Clawd lands on the board again. There are four ways up.</p>
+  <ul class="fun__flights"><li><span class="fun__pair" data-pair="rocket-punch-hero-landing" data-car="tickets-rocket-punch-hero-landing"></span><span>Tickets · Rocket punch, hero landing</span><span class="fun__who">Fern takes off for Alder, and lands back on the ticket when you answer</span></li><li><span class="fun__pair" data-pair="corkscrew-cannonball" data-car="yard-corkscrew-cannonball"></span><span>Yard · Corkscrew, cannonball</span><span class="fun__who">Alder flies</span></li><li><span class="fun__pair" data-pair="float-float-down" data-car="tickets-float-float-down"></span><span>Tickets · Float up, float down</span><span class="fun__who">Fern takes off for Alder, and lands back on the ticket when you answer</span></li><li><span class="fun__pair" data-pair="false-start-overshoot" data-car="yard-false-start-overshoot"></span><span>Yard · False start, overshoot</span><span class="fun__who">Alder flies</span></li></ul>
+</section>
+<section class="g-wrap site-wide part install" id="install" aria-labelledby="install-title" tabindex="-1">
+  <h2 class="part__title" id="install-title"><span>04</span>Start in three steps</h2>
+  <p class="install__alpha"><b>Still alpha.</b> Things will change between versions. <a href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Changelog</a></p>
+  <ol class="install__steps">
+    <li><b>Install it in Claude Code.</b><a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a></li>
+    <li><b>Start a new chat in a Git repository.</b><span>Oh My Clawd opens beside it. If it is closed, type <kbd>/clawd</kbd>.</span></li>
+    <li><b>Press Guide me.</b><span>In a new project it offers a guided start. It sets up the project with you, then a lead plans the work and brings each decision to you.</span></li>
+  </ol>
+  <div class="tour-card">
+    <a class="tour-card__pane feat__pane" href="tour.html?play" aria-label="Watch the whole build, 4 minutes"><span class="feat__shot" data-tour-shot aria-hidden="true"></span><span class="tour-card__play" aria-hidden="true"><svg><use href="#i-play"/></svg></span></a>
+    <div class="tour-card__side">
+      <div class="tour-card__hello"><img src="design/assets/half-pixel/figure-still.svg" width="150" height="100" alt=""><p>That was the short version. Want to watch a crew of Clawds build this whole site?</p></div>
+      <ol class="tour-card__chapters"><li><a href="tour.html#chapter-01"><span>01</span>Start</a></li><li><a href="tour.html#chapter-02"><span>02</span>Setup</a></li><li><a href="tour.html#chapter-03"><span>03</span>Crew</a></li><li><a href="tour.html#chapter-04"><span>04</span>Plan</a></li><li><a href="tour.html#chapter-05"><span>05</span>Mock-up</a></li><li><a href="tour.html#chapter-06"><span>06</span>Build</a></li><li><a href="tour.html#chapter-07"><span>07</span>Review and merge</a></li><li><a href="tour.html#chapter-08"><span>08</span>Release</a></li></ol>
+      <a class="hello-chat__cmd tour-card__go" href="tour.html?play"><kbd>/clawd</kbd><span>plays the whole build · 4&nbsp;min</span></a>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="g-wrap site-wide" id="footer" tabindex="-1">
-  <div class="g-footer">
-    <div class="site-foot-row">
-      <a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd"><svg aria-hidden="true"><use href="#i-download"/></svg>Download on GitHub</a>
-      <ul class="g-footer__links">
-        <li><span class="site-soon">Wiki · coming soon</span></li>
-        <li><a href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Changelog</a></li>
-      </ul>
+  <div class="g-footer fine">
+    <div class="fine__grid">
+      <p><b>Licence</b><span>The source is available under the Functional Source License 1.1, and each version becomes MIT two years after its release. The Clawd art, the look and the name are not part of it.</span><a href="https://github.com/oh-my-clawd/oh-my-clawd#licence">Read the licence</a></p>
+      <p><b>Your data</b><span>The full list of what it reads on your computer and what it keeps.</span><a href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">What it reads and stores</a></p>
+      <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
     </div>
-    <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it.</p>
-    <p class="g-disclaimer g-disclaimer--compact">This site is not an official Anthropic product.</p>
+    <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it. <a href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Changelog</a></p>
   </div>
 </footer>
 <p class="site-frames" data-frames hidden></p>

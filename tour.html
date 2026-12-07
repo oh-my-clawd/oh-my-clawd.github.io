@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a crew of Clawds built this site · Oh My Clawd</title>
+<meta name="description" content="A 4-minute replay of how a crew of Clawds built this site with Oh My Clawd, a fan-made mod for Claude Code.">
+<meta name="theme-color" content="#05090B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oh My Clawd">
+<meta property="og:title" content="How a crew of Clawds built this site · Oh My Clawd">
+<meta property="og:description" content="A 4-minute replay of how a crew of Clawds built this site with Oh My Clawd, a fan-made mod for Claude Code.">
+<meta property="og:image" content="https://oh-my-clawd.github.io/design/assets/share.png">
+<meta property="og:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, one riding off to the right, and three branches off main heading for Release.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How a crew of Clawds built this site · Oh My Clawd">
+<meta name="twitter:description" content="A 4-minute replay of how a crew of Clawds built this site with Oh My Clawd, a fan-made mod for Claude Code.">
+<meta name="twitter:image:alt" content="The Oh My Clawd logo in pixel letters, with pixel Clawds standing on and around it, one riding off to the right, and three branches off main heading for Release.">
+<link rel="canonical" href="https://oh-my-clawd.github.io/tour.html">
+<meta property="og:url" content="https://oh-my-clawd.github.io/tour.html">
+<meta name="twitter:image" content="https://oh-my-clawd.github.io/design/assets/share.png">
+<link rel="icon" href="design/assets/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="design/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design/tokens.css?v=0.3.0">
+<link rel="stylesheet" href="design/components.css?v=0.3.0">
+<link rel="stylesheet" href="site/site.css?v=0.3.0">
+<script type="module" src="site/page.js?v=0.3.0"></script>
+<link rel="stylesheet" href="site/tourpage.css?v=0.3.0">
+</head>
+<body class="g-page">
+<a class="g-skip site-skip-top" href="#footer">Skip the tour</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="car" viewBox="-2 -42 132 44">
+    <path d="M2-37L11-33H98C112-33 120-17 124-8V-5H2Z" style="fill:var(--car-fill);stroke:var(--n);stroke-width:var(--stroke-halo);stroke-opacity:var(--halo-opacity);stroke-linejoin:round"/>
+    <path d="M2-37L11-33H98C112-33 120-17 124-8V-5H2Z" style="fill:none;stroke:var(--n);stroke-width:var(--stroke-line);stroke-linejoin:round"/>
+    <circle cx="24" cy="-5" r="7" style="fill:var(--c-night);stroke:var(--n);stroke-width:var(--stroke-line)"/>
+    <circle cx="102" cy="-5" r="7" style="fill:var(--c-night);stroke:var(--n);stroke-width:var(--stroke-line)"/>
+  </symbol>
+  <symbol id="i-download" viewBox="0 0 16 16"><path d="M8 1v9m-4-4 4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+  <symbol id="i-play" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 16 16"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 16 16"><path d="M3 15V1h9l-2 3.5L12 8H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 16 16"><rect x="5.5" y="1.5" width="5" height="8" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 7.5a5 5 0 0 0 10 0M8 12.5V15" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 16 16"><path d="M9.5 2H14v4.5M14 2 9 7M6.5 14H2V9.5M2 14l5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 16 16"><path d="M8 14V2M3 7l5-5 5 5" fill="none" style="stroke:var(--c-night)" stroke-width="2.4"/></symbol>
+</svg>
+
+<header class="g-wrap site-wide tour-head">
+  <a class="tour-head__home" href="index.html"><img src="design/assets/oh-my-clawd-logo.svg" alt="Oh My Clawd home" width="180"></a>
+  <div class="tour-head__words">
+    <h1>How a crew of Clawds built this site</h1>
+    <p>4&nbsp;min · eight chapters. Scroll through it, or press Play.</p>
+  </div>
+  <a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
+</header>
+
+<main>
+  <section class="site-tour" id="tour" aria-label="A scrolling replay of how this site was made">
+    <div class="site-tour__stick">
+      <div class="g-wrap site-wide g-stage-wrap">
+        <div class="g-stage">
+          <div class="g-window g-window--side" role="region" aria-label="A drawn chat window where the mod's band and pane replay the tour" data-window>
+            <div class="g-window__bar"><span class="g-window__title" data-title></span></div>
+            <div class="g-window__body">
+              <div class="g-side" aria-hidden="true" data-sessions></div>
+              <div class="g-chat">
+                <div class="site-lines" data-lines></div>
+                <div class="g-chat__grow"></div>
+                <div class="g-dock">
+                  <div class="g-band" data-band>
+                    <div class="g-band__art" data-host="band" aria-hidden="true"></div>
+                    <div class="g-band__main">
+                      <div class="g-band__top"><span class="g-band__count" data-band-count></span><span class="g-chip g-band__tool" aria-hidden="true">Small</span></div>
+                      <div class="g-band__ask" data-band-ask hidden><span class="g-band__q" data-band-q></span><span class="g-band__picks" data-band-picks></span></div>
+                      <span class="g-band__live" data-band-live hidden></span>
+                      <span class="g-band__asking" data-band-asking aria-hidden="true" hidden>This chat is asking you</span>
+                    </div>
+                    <div class="g-band__foot">
+                      <span class="g-band__agents" data-band-agents hidden></span>
+                      <span class="g-band__gauge" aria-hidden="true">Context: 13%<i></i><span class="g-chip g-chip--line">Compact</span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="g-prompt"><svg class="g-prompt__icon" aria-hidden="true"><use href="#i-plus"/></svg><span data-typed></span><svg class="g-prompt__icon g-prompt__mic" aria-hidden="true"><use href="#i-mic"/></svg><span class="g-prompt__send"><svg aria-hidden="true"><use href="#i-send"/></svg></span></div>
+              </div>
+              <div class="g-pane g-pane--side site-pane--side" data-pane="side">
+                <div class="g-tabs"><span>Yard</span><span>Tickets</span><span>Crew</span><b class="g-tabs__expand" aria-hidden="true"><svg><use href="#i-expand"/></svg></b></div>
+                <div class="g-pane-frame" data-host="side" aria-hidden="true"></div>
+                <div class="g-pane__foot" hidden><div class="g-qcard" data-qcard></div></div>
+              </div>
+              <div class="g-pane g-pane--bottom site-pane--bottom" data-pane="bottom" hidden>
+                <div class="g-tabs"><span>Yard</span><span>Tickets</span><span>Crew</span><b class="g-tabs__expand" aria-hidden="true"><svg><use href="#i-expand"/></svg></b></div>
+                <div class="g-pane-frame" data-host="bottom" aria-hidden="true"></div>
+                <div class="g-pane__foot" hidden><div class="g-qcard" data-qcard></div></div>
+              </div>
+            </div>
+          </div>
+          <nav class="g-rail" aria-label="Jump to a chapter of the tour" data-rail>
+            <span class="g-rail__count" aria-hidden="true"><span data-rail-count>01</span><small>/08</small></span>
+            <ol>
+              <li data-chapter="01"><svg class="g-rail__car" viewBox="0 0 132 44" aria-hidden="true"><use href="#car"/></svg><a><span class="g-rail__num">01</span> <span class="g-rail__name">Start</span></a></li>
+              <li data-chapter="02"><a><span class="g-rail__num">02</span> <span class="g-rail__name">Setup</span></a></li>
+              <li data-chapter="03"><a><span class="g-rail__num">03</span> <span class="g-rail__name">Crew</span></a></li>
+              <li data-chapter="04"><a><span class="g-rail__num">04</span> <span class="g-rail__name">Plan</span></a></li>
+              <li data-chapter="05"><a><span class="g-rail__num">05</span> <span class="g-rail__name">Mock-up</span></a></li>
+              <li data-chapter="06"><a><span class="g-rail__num">06</span> <span class="g-rail__name">Build</span></a></li>
+              <li data-chapter="07"><a><span class="g-rail__num">07</span> <span class="g-rail__name">Review and merge</span></a></li>
+              <li data-chapter="08"><a><span class="g-rail__num">08</span> <span class="g-rail__name">Release</span></a></li>
+            </ol>
+            <button class="g-skip site-play" type="button" aria-label="Play the tour" data-play hidden><svg aria-hidden="true"><use href="#i-play"/></svg>Play</button>
+            <a class="g-skip" href="#footer">Skip the tour</a>
+          </nav>
+          <p class="g-caption" aria-live="polite" data-caption></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="g-wrap site-wide" id="footer" tabindex="-1">
+  <div class="g-footer">
+    <div class="site-foot-row">
+      <a class="g-btn-download" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
+      <ul class="g-footer__links">
+        <li><a href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">What it reads and stores</a></li>
+        <li><a href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Changelog</a></li>
+      </ul>
+    </div>
+    <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it.</p>
+    <p class="g-disclaimer g-disclaimer--compact">This site is not an official Anthropic product.</p>
+  </div>
+</footer>
+<p class="site-frames" data-frames hidden></p>
+</body>
+</html>
