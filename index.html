@@ -29,15 +29,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="design/tokens.css?v=0.4.1">
-<link rel="stylesheet" href="design/components.css?v=0.4.1">
-<link rel="stylesheet" href="site/site.css?v=0.4.1">
-<script type="module" src="site/hello.js?v=0.4.1"></script>
-<link rel="stylesheet" href="site/demo.css?v=0.4.1">
-<script type="module" src="site/demo.js?v=0.4.1"></script>
-<link rel="stylesheet" href="site/home.css?v=0.4.1">
-<script type="module" src="site/home.js?v=0.4.1"></script>
-<script type="module" src="site/bar.js?v=0.4.1"></script>
+<link rel="stylesheet" href="design/tokens.css?v=0.4.2">
+<link rel="stylesheet" href="design/components.css?v=0.4.2">
+<link rel="stylesheet" href="site/site.css?v=0.4.2">
+<script type="module" src="site/hello.js?v=0.4.2"></script>
+<link rel="stylesheet" href="site/demo.css?v=0.4.2">
+<script type="module" src="site/demo.js?v=0.4.2"></script>
+<link rel="stylesheet" href="site/home.css?v=0.4.2">
+<script type="module" src="site/home.js?v=0.4.2"></script>
+<script type="module" src="site/bar.js?v=0.4.2"></script>
 </head>
 <body class="g-page">
 <a class="g-skip site-skip-top" href="#content">Skip to content</a>
@@ -150,6 +150,18 @@
 </header>
 
 <main>
+<section class="g-wrap site-wide film" aria-label="The launch film">
+  <figure class="film__frame">
+    <video class="film__video" controls preload="none" playsinline
+           poster="design/assets/film/launch-poster.webp" width="1920" height="1080"
+           aria-label="Oh My Clawd launch film, 1 minute 47 seconds, with sound" aria-describedby="film-desc">
+      <source src="design/assets/film/launch-film-1080.mp4" type="video/mp4" media="(min-width: 960px)">
+      <source src="design/assets/film/launch-film.mp4" type="video/mp4">
+    </video>
+    <figcaption class="film__cap">The launch film · 1 min 47 s · with sound</figcaption>
+  </figure>
+  <p id="film-desc" class="g-sr">A square orange Clawd in a grey beret, with huge round eyes, pink cheeks and an open smile, holds up a clapperboard in front of rainbow stripes and sparkles. Beside it, in big white letters: REALLY?!?!</p>
+</section>
 <section class="g-wrap site-wide part show" id="show" aria-labelledby="show-title">
   <div class="show__stick" data-show-stick>
   <h2 class="part__title" id="show-title"><span>01</span>What it shows</h2>
@@ -252,18 +264,6 @@
     </div>
   </div>
 </section>
-<section class="g-wrap site-wide film" aria-label="The launch film">
-  <figure class="film__frame">
-    <video class="film__video" controls preload="none" playsinline
-           poster="design/assets/film/launch-poster.webp" width="1920" height="1080"
-           aria-label="Oh My Clawd launch film, 1 minute 47 seconds, with sound" aria-describedby="film-desc">
-      <source src="design/assets/film/launch-film-1080.mp4" type="video/mp4" media="(min-width: 960px)">
-      <source src="design/assets/film/launch-film.mp4" type="video/mp4">
-    </video>
-    <figcaption class="film__cap">The launch film · 1 min 47 s · with sound</figcaption>
-  </figure>
-  <p id="film-desc" class="g-sr">A square orange Clawd in a grey beret, with huge round eyes, pink cheeks and an open smile, holds up a clapperboard in front of rainbow stripes and sparkles. Beside it, in big white letters: REALLY?!?!</p>
-</section>
 </main>
 
 <footer class="g-wrap site-wide" id="footer" tabindex="-1">
@@ -274,7 +274,7 @@
       <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
     </div>
     <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it. <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Plugin changelog</a> · <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/issues">Bugs and feedback</a> (posts there are public)</p>
-    <p class="g-footer__made" data-site-version>Site version 0.4.1 · updated <time datetime="2026-12-11">11 Dec 2026</time></p>
+    <p class="g-footer__made" data-site-version>Site version 0.4.2 · updated <time datetime="2026-12-12">12 Dec 2026</time></p>
   </div>
 </footer>
 <p class="site-frames" data-frames hidden></p>
