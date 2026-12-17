@@ -28,11 +28,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="design/tokens.css?v=0.4.5">
-<link rel="stylesheet" href="design/components.css?v=0.4.5">
-<link rel="stylesheet" href="site/site.css?v=0.4.5">
-<script type="module" src="site/page.js?v=0.4.5"></script>
-<link rel="stylesheet" href="site/tourpage.css?v=0.4.5">
+<link rel="stylesheet" href="design/tokens.css?v=0.4.6">
+<link rel="stylesheet" href="design/components.css?v=0.4.6">
+<link rel="stylesheet" href="site/site.css?v=0.4.6">
+<script type="module" src="site/page.js?v=0.4.6"></script>
+<link rel="stylesheet" href="site/tourpage.css?v=0.4.6">
 </head>
 <body class="g-page">
 <a class="g-skip site-skip-top" href="#footer">Skip the tour</a>
@@ -61,7 +61,7 @@
     <p tabindex="-1">4&nbsp;min · eight chapters. Scroll through it, or press Play.</p>
     <button type="button" class="site-pause" data-pause-motion aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-pause"/></svg>Pause motion</button>
   </div>
-  <a class="g-btn-download" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
+  <a class="g-btn-download" href="./#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
 </header>
 
 <main>
@@ -119,6 +119,7 @@
             </ol>
             <button class="g-skip site-play" type="button" aria-label="Play the tour" data-play hidden><svg aria-hidden="true"><use href="#i-play"/></svg>Play</button>
             <a class="g-skip" href="#footer">Skip the tour</a>
+            <span class="tour-out"><a href="./#watch">Exit tour</a><span aria-hidden="true" data-rail-name></span><a href="./#install" aria-label="Install in Claude Code"><svg aria-hidden="true"><use href="#i-download"/></svg>Install</a></span>
           </nav>
           <p class="g-caption" aria-live="polite" data-caption></p>
         </div>
@@ -140,7 +141,7 @@
 <footer class="g-wrap site-wide" id="footer" tabindex="-1">
   <div class="g-footer">
     <div class="site-foot-row">
-      <a class="g-btn-download" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
+      <a class="g-btn-download" href="./#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
       <ul class="g-footer__links">
         <li><a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">What it reads and stores</a></li>
         <li><a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Plugin changelog</a></li>
@@ -148,7 +149,7 @@
       </ul>
     </div>
     <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it.</p>
-    <p class="g-footer__made" data-site-version>Site version 0.4.5 · updated <time datetime="2026-12-13">13 Dec 2026</time></p>
+    <p class="g-footer__made" data-site-version>Site version 0.4.6 · updated <time datetime="2026-12-17">17 Dec 2026</time></p>
     <p class="g-disclaimer g-disclaimer--compact">This site is not an official Anthropic product. Oh My Clawd is a fan-made mod for Claude Code.</p>
   </div>
 </footer>

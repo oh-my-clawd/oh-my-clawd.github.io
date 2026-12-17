@@ -25,19 +25,19 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="design/assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Oh My Clawd","applicationCategory":"Claude Code plugin","description":"A Claude Code plugin. Reads local Git and chat records. Keeps its tickets outside your repository.","url":"https://oh-my-clawd.github.io/","image":"https://oh-my-clawd.github.io/design/assets/share.png","installUrl":"https://github.com/oh-my-clawd/oh-my-clawd#install","operatingSystem":"Windows, macOS","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://github.com/oh-my-clawd/oh-my-clawd/blob/main/LICENSE"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Oh My Clawd","applicationCategory":"Claude Code plugin","description":"A Claude Code plugin. Reads local Git, chats and another tool’s logs. Keeps its own data outside your repository.","url":"https://oh-my-clawd.github.io/","image":"https://oh-my-clawd.github.io/design/assets/share.png","installUrl":"https://github.com/oh-my-clawd/oh-my-clawd#install","operatingSystem":"Windows, macOS","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://github.com/oh-my-clawd/oh-my-clawd/blob/main/LICENSE"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="design/tokens.css?v=0.4.5">
-<link rel="stylesheet" href="design/components.css?v=0.4.5">
-<link rel="stylesheet" href="site/site.css?v=0.4.5">
-<script type="module" src="site/hello.js?v=0.4.5"></script>
-<link rel="stylesheet" href="site/demo.css?v=0.4.5">
-<script type="module" src="site/demo.js?v=0.4.5"></script>
-<link rel="stylesheet" href="site/home.css?v=0.4.5">
-<script type="module" src="site/home.js?v=0.4.5"></script>
-<script type="module" src="site/bar.js?v=0.4.5"></script>
+<link rel="stylesheet" href="design/tokens.css?v=0.4.6">
+<link rel="stylesheet" href="design/components.css?v=0.4.6">
+<link rel="stylesheet" href="site/site.css?v=0.4.6">
+<script type="module" src="site/hello.js?v=0.4.6"></script>
+<link rel="stylesheet" href="site/demo.css?v=0.4.6">
+<script type="module" src="site/demo.js?v=0.4.6"></script>
+<link rel="stylesheet" href="site/home.css?v=0.4.6">
+<script type="module" src="site/home.js?v=0.4.6"></script>
+<script type="module" src="site/bar.js?v=0.4.6"></script>
 </head>
 <body class="g-page">
 <a class="g-skip site-skip-top" href="#content">Skip to content</a>
@@ -124,7 +124,7 @@
     </section>
       <div class="g-hero__cta">
         <a class="g-btn-download" href="#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
-        <span class="site-soon"><span>A Claude Code plugin.</span> <span>Reads local Git and chat records.</span> <span>Keeps its tickets outside your repository.</span></span>
+        <span class="site-soon"><span>A Claude Code plugin.</span> <span>Reads local Git, chats and another tool’s logs.</span> <span>Keeps its own data outside your repository.</span></span>
         <a class="hero-data" href="#reads">What it reads and stores</a>
       </div>
       <a class="hero-film" href="#watch"><img data-hello src="design/assets/half-pixel/figure-still.svg" width="150" height="100" alt=""><span><span class="hero-film__go"><svg class="hello-chat__play" aria-hidden="true"><use href="#i-play"/></svg>Watch the film · 1:47</span><span class="hero-film__sub">Half-Pixel’s launch film</span></span></a>
@@ -168,7 +168,7 @@
     <div class="show__board">
     <p class="show__now" data-show-now aria-live="polite"></p>
     <div class="show__pane feat__pane">
-      <div class="feat__tabs" aria-hidden="true" data-show-tabs><span data-tab="Yard">Yard</span><span data-tab="Tickets" class="is-on">Tickets</span><span data-tab="Crew">Crew</span></div>
+      <div class="feat__tabs" role="group" aria-label="Board view" data-show-tabs><button type="button" data-tab="Yard" aria-pressed="false">Yard</button><button type="button" data-tab="Tickets" class="is-on" aria-pressed="true">Tickets</button><button type="button" data-tab="Crew" aria-pressed="false">Crew</button></div>
       <div class="show__view">
         <div class="feat__shot" data-shot-host data-show-host aria-hidden="true"></div>
         <button type="button" class="show__nudge" data-nudge="-1" aria-label="Move the view left"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
@@ -249,15 +249,15 @@
   </ol>
   <details class="install__more install__more--label"><summary class="install__fold">What it touches, and how to update or remove it<svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary>
   <div class="install__label" id="reads" role="region" tabindex="-1" aria-labelledby="reads-title">
-    <div class="install__head"><h3 id="reads-title">What it touches</h3><p>A plain Claude Code plugin. Nothing is patched.</p></div>
+    <div class="install__head"><h3 id="reads-title">What it touches</h3><p>A plain Claude Code plugin. This is a summary: <a style="color:inherit" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">read the full section in its README</a>.</p></div>
     <dl>
-      <div><dt>Needs</dt><dd>Windows or macOS; Linux has not been tried. Node.js 24 or later on your PATH, for chat titles and for checking that your answers arrived. If <code>/clawd</code> does nothing, update Claude Code first.</dd></div>
-      <div><dt>Reads</dt><dd>On your computer only: your repository’s history and your chats’ records.</dd></div>
-      <div><dt>Keeps</dt><dd>Its tickets and notes in one folder outside your repository.</dd></div>
-      <div><dt>Adds</dt><dd>A short set of working rules to each chat while tickets are on; <code>/clawd tickets off</code> removes them. Its tools and rules add roughly 800 tokens to each chat’s instructions, or roughly 2,000 with tickets on. It makes no model calls of its own, and starts a turn only when you press an answer in the band.</dd></div>
-      <div class="is-never"><dt>Never</dt><dd>Changes, merges or releases your repository, and never fetches from remotes.</dd></div>
+      <div><dt>Needs</dt><dd>Windows or macOS; Linux has not been tried. The Claude Code desktop app, for the pictures and for saving tickets, questions and set-up choices; in a terminal you get only the band, as text. Node.js 24 or later on your PATH, for chat titles and for checking that your answers arrived. If <code>/clawd</code> does nothing, update Claude Code first.</dd></div>
+      <div><dt>Reads</dt><dd>On your computer only: Git, Claude Code chat transcripts, the desktop app’s session records and chat list, and another coding tool’s session logs. From a recent log of that tool it takes the session’s id, start time and folder; if that folder is in this repository, also whether the last task started or finished. It uses nothing else from the log.</dd></div>
+      <div><dt>Keeps</dt><dd>Its own data, including chat heartbeats (what each chat is doing), tickets, decisions, set-up answers and an activity log, in <code>oh-my-clawd/</code> inside your Claude Code config folder (<code>~/.claude/</code> by default, or <code>CLAUDE_CONFIG_DIR</code>). To check merges, it also uses a scratch Git repository in your system’s temp folder.</dd></div>
+      <div><dt>Adds</dt><dd>A short set of working rules to each chat while tickets are on; typing <code>/clawd</code> for the first time turns tickets on. <code>/clawd tickets off</code> removes the rules, except from a chat that still has a guided step or a saved release command from the guide. Its tools and rules add roughly 800 tokens to each chat’s instructions, or roughly 2,000 with tickets on. It makes no model calls of its own. It starts a turn in a chat only when you press an answer in the band or on a ticket’s card, which reaches the chat that asked as if you had typed it. The one exception: once you choose <b>Guide me</b>, it also gives the chat running the guide its next step once, after a folder move or Git set-up. Actions in the pane go to the coordinating chat.</dd></div>
+      <div class="is-never"><dt>Never</dt><dd>Changes, merges or releases your repository itself, or fetches from Git remotes. It reads the remote details your local repository already holds.</dd></div>
       <div><dt>Update</dt><dd>In a terminal: <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>marketplace</span> <span>update</span> <span>oh-my-clawd</span></code>, then <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>update</span> <span>oh-my-clawd@oh-my-clawd</span></code>. Start a new chat; if nothing changed, restart Claude Code.</dd></div>
-      <div><dt>Remove</dt><dd>In the desktop app: <b>+</b>, then <b>Plugins</b>, then <b>Manage plugins</b>. In Claude Code in a terminal: <code>/plugin uninstall oh-my-clawd</code>. Your tickets stay in <code>~/.claude/oh-my-clawd</code>; delete that folder if you want them gone too.</dd></div>
+      <div><dt>Remove</dt><dd>In the desktop app: <b>+</b>, then <b>Plugins</b>, then <b>Manage plugins</b>, and uninstall Oh My Clawd. In Claude Code in a terminal: <code>/plugin uninstall oh-my-clawd</code>. Your tickets and the plugin’s other local data stay in the <code>oh-my-clawd/</code> folder named under Keeps; delete that folder if you want them gone too.</dd></div>
     </dl>
   </div>
   </details>
@@ -268,11 +268,11 @@
   <div class="g-footer fine">
     <div class="fine__grid">
       <p><b>Licence</b><span>The source is available under the Functional Source License 1.1, and each version becomes MIT two years after its release. The Clawd art, the look and the name are not part of it. The critters are fan art based on the Claude Code mascot. Claude and Claude Code are trademarks of Anthropic.</span><a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#licence">Read the licence</a></p>
-      <p><b>Your data</b><span>The full list of what it reads on your computer and what it keeps.</span><a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">What it reads and stores</a></p>
+      <p><b>Your data</b><span>What it reads on your computer and what it keeps, from the plugin’s README.</span><a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">What it reads and stores</a></p>
       <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
     </div>
     <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it. <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Plugin changelog</a> · <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/issues">Bugs and feedback</a> (posts there are public)</p>
-    <p class="g-footer__made" data-site-version>Site version 0.4.5 · updated <time datetime="2026-12-13">13 Dec 2026</time></p>
+    <p class="g-footer__made" data-site-version>Site version 0.4.6 · updated <time datetime="2026-12-17">17 Dec 2026</time></p>
   </div>
 </footer>
 <p class="site-frames" data-frames hidden></p>
