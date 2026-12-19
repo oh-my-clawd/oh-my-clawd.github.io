@@ -29,15 +29,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="design/tokens.css?v=0.4.7">
-<link rel="stylesheet" href="design/components.css?v=0.4.7">
-<link rel="stylesheet" href="site/site.css?v=0.4.7">
-<script type="module" src="site/hello.js?v=0.4.7"></script>
-<link rel="stylesheet" href="site/demo.css?v=0.4.7">
-<script type="module" src="site/demo.js?v=0.4.7"></script>
-<link rel="stylesheet" href="site/home.css?v=0.4.7">
-<script type="module" src="site/home.js?v=0.4.7"></script>
-<script type="module" src="site/bar.js?v=0.4.7"></script>
+<link rel="stylesheet" href="design/tokens.css?v=0.4.8">
+<link rel="stylesheet" href="design/components.css?v=0.4.8">
+<link rel="stylesheet" href="site/site.css?v=0.4.8">
+<script type="module" src="site/hello.js?v=0.4.8"></script>
+<link rel="stylesheet" href="site/demo.css?v=0.4.8">
+<script type="module" src="site/demo.js?v=0.4.8"></script>
+<link rel="stylesheet" href="site/home.css?v=0.4.8">
+<script type="module" src="site/home.js?v=0.4.8"></script>
+<script type="module" src="site/bar.js?v=0.4.8"></script>
 </head>
 <body class="g-page">
 <a class="g-skip site-skip-top" href="#content">Skip to content</a>
@@ -239,8 +239,8 @@
       <span>Then choose <b>Add plugin</b>.</span>
       <details class="install__more"><summary class="install__fold">Or use a terminal<svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary>
         <div class="install__folded">
-          <span>In Claude Code in a terminal, enter this line:</span>
-          <span class="install__line"><code><span>/plugin</span> <span>install</span> <span>oh-my-clawd</span> <span>--marketplace</span> <span>oh-my-clawd/oh-my-clawd</span></code><button type="button" class="install__copy" data-copy aria-label="Copy the install line">Copy</button></span>
+          <span>In a terminal, enter this line:</span>
+          <span class="install__line"><code class="is-cmd"><span>claude</span> <span>plugin</span> <span>install</span> <span>oh-my-clawd</span> <span>--marketplace</span> <span>oh-my-clawd/oh-my-clawd</span></code><button type="button" class="install__copy" data-copy aria-label="Copy the install line">Copy</button></span>
         </div>
       </details>
       <a class="install__more-link" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#install">All install options on GitHub</a>
@@ -258,7 +258,7 @@
       <div><dt>Adds</dt><dd>A short set of working rules to each chat while tickets are on; typing <code>/clawd</code> for the first time turns tickets on. <code>/clawd tickets off</code> removes the rules, except from a chat that still has a guided step or a saved release command from the guide. Its tools and rules add roughly 800 tokens to each chat’s instructions, or roughly 2,000 with tickets on. It makes no model calls of its own. It starts a turn in a chat only when you press an answer in the band or on a ticket’s card, which reaches the chat that asked as if you had typed it. The one exception: once you choose <b>Guide me</b>, it also gives the chat running the guide its next step once, after a folder move or Git set-up. Actions in the pane go to the coordinating chat.</dd></div>
       <div class="is-never"><dt>Never</dt><dd>Changes, merges or releases your repository itself, or fetches from Git remotes. It reads the remote details your local repository already holds.</dd></div>
       <div><dt>Update</dt><dd>In a terminal: <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>marketplace</span> <span>update</span> <span>oh-my-clawd</span></code>, then <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>update</span> <span>oh-my-clawd@oh-my-clawd</span></code>. Start a new chat; if nothing changed, restart Claude Code.</dd></div>
-      <div><dt>Remove</dt><dd>In the desktop app: <b>+</b>, then <b>Plugins</b>, then <b>Manage plugins</b>, and uninstall Oh My Clawd. In Claude Code in a terminal: <code>/plugin uninstall oh-my-clawd</code>. Your tickets and the plugin’s other local data stay in the <code>oh-my-clawd/</code> folder named under Keeps; delete that folder if you want them gone too.</dd></div>
+      <div><dt>Remove</dt><dd>In the desktop app: <b>+</b>, then <b>Plugins</b>, then <b>Manage plugins</b>, and uninstall Oh My Clawd. In a terminal: <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>uninstall</span> <span>oh-my-clawd@oh-my-clawd</span></code>. Your tickets and the plugin’s other local data stay in the <code>oh-my-clawd/</code> folder named under Keeps; delete that folder if you want them gone too.</dd></div>
     </dl>
   </div>
   </details>
@@ -273,7 +273,7 @@
       <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
     </div>
     <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it. <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Plugin changelog</a> · <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/issues">Bugs and feedback</a> (posts there are public)</p>
-    <p class="g-footer__made" data-site-version>Site version 0.4.7 · updated <time datetime="2026-12-19">19 Dec 2026</time></p>
+    <p class="g-footer__made" data-site-version>Site version 0.4.8 · updated <time datetime="2026-12-19">19 Dec 2026</time></p>
   </div>
 </footer>
 <p class="site-frames" data-frames hidden></p>
