@@ -29,15 +29,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="design/tokens.css?v=0.4.8">
-<link rel="stylesheet" href="design/components.css?v=0.4.8">
-<link rel="stylesheet" href="site/site.css?v=0.4.8">
-<script type="module" src="site/hello.js?v=0.4.8"></script>
-<link rel="stylesheet" href="site/demo.css?v=0.4.8">
-<script type="module" src="site/demo.js?v=0.4.8"></script>
-<link rel="stylesheet" href="site/home.css?v=0.4.8">
-<script type="module" src="site/home.js?v=0.4.8"></script>
-<script type="module" src="site/bar.js?v=0.4.8"></script>
+<link rel="stylesheet" href="design/tokens.css?v=0.4.9">
+<link rel="stylesheet" href="design/components.css?v=0.4.9">
+<link rel="stylesheet" href="site/site.css?v=0.4.9">
+<script type="module" src="site/hello.js?v=0.4.9"></script>
+<link rel="stylesheet" href="site/demo.css?v=0.4.9">
+<script type="module" src="site/demo.js?v=0.4.9"></script>
+<link rel="stylesheet" href="site/home.css?v=0.4.9">
+<script type="module" src="site/home.js?v=0.4.9"></script>
+<script type="module" src="site/bar.js?v=0.4.9"></script>
+<noscript><style>.g-page .install__panel[hidden]{display:grid!important}.g-page .install__also > .install__fold{display:none}</style></noscript>
 </head>
 <body class="g-page">
 <a class="g-skip site-skip-top" href="#content">Skip to content</a>
@@ -77,40 +78,40 @@
 </svg>
 
 <header class="g-wrap site-wide site-hero">
-  <div class="site-banner"><img src="design/assets/oh-my-clawd-logo.svg" alt="Oh My Clawd"><span class="site-banner__tag">Alpha</span>
-    <button type="button" class="site-pause" data-pause-motion aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-pause"/></svg>Pause motion</button></div>
+  <div class="site-banner"><img src="design/assets/oh-my-clawd-logo.svg" alt="Oh My Clawd"><span class="site-banner__tag">Alpha</span></div>
   <div class="hero-fan-row">
     <p class="hero-fan"><svg aria-hidden="true"><use href="#i-flag"/></svg>A fan-made mod for Claude Code. Not an official Anthropic product.</p>
+    <button type="button" class="site-pause" data-pause-motion aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-pause"/></svg>Pause motion</button>
   </div>
   <div class="hero-first" id="content">
       <h1 class="hero-line">You steer. A crew of Clawds builds.</h1>
-      <p class="g-lead">You steer one lead chat in the Claude Code desktop app. Beside it, Oh My Clawd draws the ticket board and the crew of Clawds at work. When a chat needs you, it asks in the band, right above your message box.</p>
-    <section class="hero-demo" aria-labelledby="demo-title" data-demo>
-      <h2 class="hero-demo__title" id="demo-title"><span>Try it:</span> Hazel needs your yes</h2>
-      <div class="hero-demo__foot">
-        <p aria-live="polite" tabindex="-1" data-demo-says></p>
-        <span class="hero-demo__done" data-demo-done hidden>
-          <button class="hero-demo__replay" type="button" data-demo-replay><svg aria-hidden="true"><use href="#i-replay"/></svg>Replay</button>
-        </span>
+      <div class="hero-words">
+        <p class="g-lead"><span class="hero-words__wide">A Claude Code plugin that shows what every chat is doing and brings you the one that needs your yes. Answer it, and the work carries on.</span><span class="hero-words__phone">A Claude Code plugin that shows every chat at work and brings you the one that needs your yes.</span></p>
+        <p class="hero-data">On your computer it reads local Git, your chats and another tool’s logs, and keeps its own data outside your repository. <a href="#reads">What it reads and stores</a></p>
       </div>
+    <section class="hero-demo" aria-labelledby="demo-title" data-demo>
+      <div class="hero-demo__head">
+        <h2 class="hero-demo__title" id="demo-title" data-demo-title><span>Try it:</span> Hazel needs your yes</h2>
+        <span class="hero-demo__done" data-demo-done hidden><button class="hero-demo__replay" type="button" data-demo-replay><svg aria-hidden="true"><use href="#i-replay"/></svg>Replay</button></span>
+        <button type="button" class="site-pause" data-pause-motion aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-pause"/></svg>Pause motion</button>
+      </div>
+      <p class="g-sr" aria-live="polite" tabindex="-1" data-demo-says></p>
       <div class="g-window">
         <div class="hero-demo__chat">
           <div class="hero-demo__lines">
-            <p class="g-reply" data-demo-line>Hazel’s mock-up is ready.</p>
-            <div class="g-mock" role="img" aria-label="A preview of Hazel's mock-up of the tour page: its colours, and the chapter list with chapter 5 lit">
-  <div class="g-mock__head"><b>Tour page · mock-up</b><span class="g-mock__label">Preview</span></div>
-  <div class="g-mock__stage" aria-hidden="true">
-    <div class="g-mock__side">
-      <div class="g-mock__chips"><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="g-mock__rail"><i></i><i></i><i></i><i></i><i class="now"></i><i></i><i></i><i></i></div>
-    </div>
-  </div>
-</div>
+            <p class="g-reply">Hazel, your designer, has the launch film’s cover ready.</p>
+            <div class="g-mock hero-card" role="img" aria-label="Hazel’s cover for the launch film: a square orange Clawd in a grey beret holds up a clapperboard in front of rainbow stripes, beside the words REALLY?!?!">
+              <div class="g-mock__head"><b>Launch film cover</b><span class="g-mock__label">Mock-up</span></div>
+              <div class="hero-card__body">
+                <img src="design/assets/film/launch-poster.webp" width="1920" height="1080" alt="" decoding="async">
+                <div class="hero-card__side"><div><p class="hero-card__k">Colours</p><div class="hero-card__sw"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div><p class="hero-card__k">For</p><p class="hero-card__for">Our launch film</p></div></div>
+              </div>
+            </div>
           </div>
           <div class="g-band">
             <div class="g-band__art" data-demo-band aria-hidden="true"></div>
             <div class="g-band__main">
-              <div class="g-band__top"><span class="g-band__count"></span><span class="g-chip g-band__tool" aria-hidden="true">Small</span></div>
+              <div class="g-band__top"><span class="g-band__count"></span></div>
               <div class="g-band__ask" data-aside hidden><span class="g-band__q"></span><span class="g-band__picks" role="group" aria-label="Your answer"></span></div>
               <span class="g-band__asking" data-from hidden></span>
             </div>
@@ -120,14 +121,12 @@
         <div class="hero-demo__board" data-demo-board aria-hidden="true"></div>
         <p class="hero-demo__move" aria-hidden="true">T2 <span class="g-chip" data-demo-stage>Mock-up</span></p>
       </div>
-      <p class="hero-demo__cap">Made for the Claude Code desktop app, where the pictures show. In a terminal you get the band only.</p>
+      <p class="hero-demo__cap">Made for the Claude Code desktop app, where the pictures show. In a terminal you get text only.</p>
     </section>
       <div class="g-hero__cta">
         <a class="g-btn-download" href="#install"><svg aria-hidden="true"><use href="#i-download"/></svg>Install in Claude Code</a>
-        <span class="site-soon"><span>A Claude Code plugin.</span> <span>Reads local Git, chats and another tool’s logs.</span> <span>Keeps its own data outside your repository.</span></span>
-        <a class="hero-data" href="#reads">What it reads and stores</a>
       </div>
-      <a class="hero-film" href="#watch"><img data-hello src="design/assets/half-pixel/figure-still.svg" width="150" height="100" alt=""><span><span class="hero-film__go"><svg class="hello-chat__play" aria-hidden="true"><use href="#i-play"/></svg>Watch the film · 1:47</span><span class="hero-film__sub">Half-Pixel’s launch film</span></span></a>
+      <a class="hero-film" href="#watch"><img data-hello src="design/assets/half-pixel/figure-still.svg" width="162" height="108" alt=""><span><span class="hero-film__go"><svg class="hello-chat__play" aria-hidden="true"><use href="#i-play"/></svg>Watch the film · 1:47</span><span class="hero-film__sub">Half-Pixel’s launch film</span></span></a>
   </div>
 
 </header>
@@ -237,31 +236,38 @@
     <li><b>Add the plugin.</b><span>In the desktop app, click <b>+</b> beside the message box, then <b>Plugins</b>. Choose <b>Add marketplace</b> and enter:</span>
       <span class="install__line install__line--name"><code>oh-my-clawd/oh-my-clawd</code><button type="button" class="install__copy" data-copy aria-label="Copy oh-my-clawd/oh-my-clawd">Copy</button></span>
       <span>Then choose <b>Add plugin</b>.</span>
-      <details class="install__more"><summary class="install__fold">Or use a terminal<svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary>
-        <div class="install__folded">
-          <span>In a terminal, enter this line:</span>
-          <span class="install__line"><code class="is-cmd"><span>claude</span> <span>plugin</span> <span>install</span> <span>oh-my-clawd</span> <span>--marketplace</span> <span>oh-my-clawd/oh-my-clawd</span></code><button type="button" class="install__copy" data-copy aria-label="Copy the install line">Copy</button></span>
-        </div>
-      </details>
-      <a class="install__more-link" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#install">All install options on GitHub</a>
     </li>
-    <li><b>Start a new chat in a Git repository.</b><span>Oh My Clawd opens beside it. If it is closed, type <kbd>/clawd</kbd>.</span></li>
-    <li><b>Press Guide me.</b><span>In a new project it offers a guided start. Its first question is “Who leads this project?” It sets up the project with you, then a lead plans the work and brings each decision to you.</span></li>
+    <li><b>Start a new chat in a Git repository.</b><span>Oh My Clawd opens beside it. <span class="install__then">If it is closed, type:</span></span>
+      <span class="install__line install__thing"><code><kbd>/clawd</kbd></code></span>
+    </li>
+    <li><b>Press Guide me.</b><span>In a new project it offers a guided start. <span class="install__then">Its first question is:</span></span>
+      <span class="install__line install__thing"><code class="install__quote">“Who leads this project?”</code></span>
+      <span>The guided start sets up the project with you, then a lead plans the work and brings each decision to you.</span>
+    </li>
   </ol>
-  <details class="install__more install__more--label"><summary class="install__fold">What it touches, and how to update or remove it<svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary>
+  <div class="install__also">
+    <button type="button" class="install__fold" aria-expanded="false" aria-controls="install-term">Or use a terminal<svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <div class="install__folded install__panel" id="install-term" hidden>
+      <span>In a terminal, enter this line:</span>
+      <span class="install__line"><code class="is-cmd"><span>claude</span> <span>plugin</span> <span>install</span> <span>oh-my-clawd</span> <span>--marketplace</span> <span>oh-my-clawd/oh-my-clawd</span></code><button type="button" class="install__copy" data-copy aria-label="Copy the install line">Copy</button></span>
+    </div>
+    <a class="install__more-link" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#install">All install options on GitHub</a>
+    <button type="button" class="install__fold" aria-expanded="false" aria-controls="install-touch">What it touches, and how to update or remove it<svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <div class="install__panel install__panel--label" id="install-touch" hidden>
   <div class="install__label" id="reads" role="region" tabindex="-1" aria-labelledby="reads-title">
     <div class="install__head"><h3 id="reads-title">What it touches</h3><p>A plain Claude Code plugin. This is a summary: <a style="color:inherit" target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd#local-data-and-settings">read the full section in its README</a>.</p></div>
     <dl>
-      <div><dt>Needs</dt><dd>Windows or macOS; Linux has not been tried. The Claude Code desktop app, for the pictures and for saving tickets, questions and set-up choices; in a terminal you get only the band, as text. Node.js 24 or later on your PATH, for chat titles and for checking that your answers arrived. If <code>/clawd</code> does nothing, update Claude Code first.</dd></div>
+      <div><dt>Needs</dt><dd>Windows or macOS; Linux has not been tried. The Claude Code desktop app, for the pictures and for saving tickets, questions and set-up choices; in a terminal you get only text. Node.js 24 or later on your PATH, for chat titles and for checking that your answers arrived. If <code>/clawd</code> does nothing, update Claude Code first.</dd></div>
       <div><dt>Reads</dt><dd>On your computer only: Git, Claude Code chat transcripts, the desktop app’s session records and chat list, and another coding tool’s session logs. From a recent log of that tool it takes the session’s id, start time and folder; if that folder is in this repository, also whether the last task started or finished. It uses nothing else from the log.</dd></div>
-      <div><dt>Keeps</dt><dd>Its own data, including chat heartbeats (what each chat is doing), tickets, decisions, set-up answers and an activity log, in <code>oh-my-clawd/</code> inside your Claude Code config folder (<code>~/.claude/</code> by default, or <code>CLAUDE_CONFIG_DIR</code>). To check merges, it also uses a scratch Git repository in your system’s temp folder.</dd></div>
+      <div><dt>Keeps</dt><dd>Its own data, including chat heartbeats (what each chat is doing), tickets, decisions, set-up answers and an activity log, in <code>oh-my-clawd/</code> inside your Claude Code config folder (<code>~/.claude/</code> by default, or <code>CLAUDE_CONFIG_DIR</code>), outside your repository. To check merges, it also uses a scratch Git repository in your system’s temp folder.</dd></div>
       <div><dt>Adds</dt><dd>A short set of working rules to each chat while tickets are on; typing <code>/clawd</code> for the first time turns tickets on. <code>/clawd tickets off</code> removes the rules, except from a chat that still has a guided step or a saved release command from the guide. Its tools and rules add roughly 800 tokens to each chat’s instructions, or roughly 2,000 with tickets on. It makes no model calls of its own. It starts a turn in a chat only when you press an answer in the band or on a ticket’s card, which reaches the chat that asked as if you had typed it. The one exception: once you choose <b>Guide me</b>, it also gives the chat running the guide its next step once, after a folder move or Git set-up. Actions in the pane go to the coordinating chat.</dd></div>
       <div class="is-never"><dt>Never</dt><dd>Changes, merges or releases your repository itself, or fetches from Git remotes. It reads the remote details your local repository already holds.</dd></div>
       <div><dt>Update</dt><dd>In a terminal: <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>marketplace</span> <span>update</span> <span>oh-my-clawd</span></code>, then <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>update</span> <span>oh-my-clawd@oh-my-clawd</span></code>. Start a new chat; if nothing changed, restart Claude Code.</dd></div>
       <div><dt>Remove</dt><dd>In the desktop app: <b>+</b>, then <b>Plugins</b>, then <b>Manage plugins</b>, and uninstall Oh My Clawd. In a terminal: <code class="is-cmd"><span>claude</span> <span>plugin</span> <span>uninstall</span> <span>oh-my-clawd@oh-my-clawd</span></code>. Your tickets and the plugin’s other local data stay in the <code>oh-my-clawd/</code> folder named under Keeps; delete that folder if you want them gone too.</dd></div>
     </dl>
   </div>
-  </details>
+    </div>
+  </div>
 </section>
 </main>
 
@@ -273,7 +279,7 @@
       <p class="g-disclaimer"><svg aria-hidden="true"><use href="#i-flag"/></svg><span><strong>This site is not an official Anthropic product.</strong> Oh My Clawd is a fan-made mod for Claude Code. It is not made, endorsed or supported by the makers of Claude.</span></p>
     </div>
     <p class="g-footer__made">Made like this: a crew of Clawds built this site with Oh My Clawd, and one person steered it. <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/releases">Plugin changelog</a> · <a target="_blank" rel="noopener" href="https://github.com/oh-my-clawd/oh-my-clawd/issues">Bugs and feedback</a> (posts there are public)</p>
-    <p class="g-footer__made" data-site-version>Site version 0.4.8 · updated <time datetime="2026-12-19">19 Dec 2026</time></p>
+    <p class="g-footer__made" data-site-version>Site version 0.4.9 · updated <time datetime="2026-12-21">21 Dec 2026</time></p>
   </div>
 </footer>
 <p class="site-frames" data-frames hidden></p>
