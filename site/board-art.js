@@ -1,1 +1,1 @@
-"use strict";export const ART="design/assets/board/";export const INPUTS="dd8dcce2f563fa05";export const T2={"0":[265,48,137.5,54.5],"1":[422.33,27,220.17,82.5],"2":[893.67,27,145.5,82.5],"3":[1208,27,145.5,82.5],"4":[1522.33,27,145.5,82.5]};
+"use strict";export const ART="design/assets/board/";export const INPUTS="e9ad491e21ffb50c";export const T2={"0":[265,48,137.5,54.5],"1":[422.33,27,220.17,82.5],"2":[893.67,27,145.5,82.5],"3":[1208,27,145.5,82.5],"4":[1522.33,27,145.5,82.5]};
